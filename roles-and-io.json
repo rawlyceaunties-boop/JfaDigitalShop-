@@ -1,0 +1,40 @@
+{
+  "notice": "Fictional demo fixtures only. Never enter real credentials or personal data.",
+  "users": [
+    {
+      "alias": "ADMIN-001",
+      "role": "admin"
+    },
+    {
+      "alias": "STAFF-001",
+      "role": "staff"
+    },
+    {
+      "alias": "CLIENT-001",
+      "role": "client"
+    },
+    {
+      "alias": "CLIENT-NEW",
+      "role": "client"
+    }
+  ],
+  "permissions": {
+    "admin": [
+      "catalog.read",
+      "catalog.write",
+      "users.read",
+      "requests.read",
+      "system.test"
+    ],
+    "staff": [
+      "catalog.read",
+      "requests.read",
+      "requests.update"
+    ],
+    "client": [
+      "catalog.read",
+      "requests.create",
+      "profile.read"
+    ]
+  }
+}
