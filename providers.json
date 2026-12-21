@@ -1,0 +1,64 @@
+{
+  "mode": "DISABLED_PRESETS_ONLY",
+  "providers": [
+    {
+      "id": "EMAIL",
+      "purpose": "Email verification and notices",
+      "mode": "FUTURE_ADAPTER",
+      "env": [
+        "EMAIL_API_KEY"
+      ]
+    },
+    {
+      "id": "SMS_PHONE",
+      "purpose": "SMS/phone OTP",
+      "mode": "FUTURE_ADAPTER",
+      "env": [
+        "SMS_API_KEY"
+      ]
+    },
+    {
+      "id": "GOOGLE_OAUTH",
+      "purpose": "OIDC sign-in",
+      "mode": "DISABLED",
+      "env": [
+        "GOOGLE_CLIENT_ID",
+        "GOOGLE_CLIENT_SECRET"
+      ]
+    },
+    {
+      "id": "SOCIAL_OAUTH",
+      "purpose": "Social sign-in",
+      "mode": "DISABLED",
+      "env": [
+        "SOCIAL_CLIENT_ID",
+        "SOCIAL_CLIENT_SECRET"
+      ]
+    },
+    {
+      "id": "SOCIAL_PUBLISH",
+      "purpose": "Approved social publishing",
+      "mode": "DISABLED",
+      "env": [
+        "SOCIAL_API_TOKEN"
+      ]
+    },
+    {
+      "id": "WEBHOOK",
+      "purpose": "Third-party event integration",
+      "mode": "DISABLED",
+      "env": [
+        "WEBHOOK_SIGNING_SECRET"
+      ]
+    }
+  ],
+  "requirements": [
+    "No client-side secrets",
+    "HTTPS",
+    "Server-side role authorization",
+    "Consent and privacy notices",
+    "Rate limiting and audit logs",
+    "Human approval before social publishing"
+  ],
+  "warning": "Planning presets only. No real OAuth, phone, email or social API calls are active."
+}
