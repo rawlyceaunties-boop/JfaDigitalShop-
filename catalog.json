@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.0.0",
+  "package": "JFA Digital Shop Demo",
+  "version": "0.1.0",
+  "currency": "KES",
+  "price_policy": "All prices are placeholders pending supplier verification.",
+  "modules": [
+    {
+      "id": "FE",
+      "name": "Fire Extinguishers",
+      "kind": "Products",
+      "description": "Fire Extinguishers: product/service selection, site suitability and lifecycle information.",
+      "glyph": "🧯",
+      "items": [
+        {
+          "sku": "JFA-FE-ABC02",
+          "name": "2 kg ABC Dry Powder",
+          "type": "Portable multipurpose",
+          "audiences": [
+            "Homes",
+            "vehicles",
+            "small shops"
+          ],
+          "uses": "Use only for suitable risks confirmed by the extinguisher label and site assessment.",
+          "end_of_life": "Professionally inspect, recharge or decommission; never put a pressurised cylinder in household waste.",
+          "price_display": "Price to be confirmed"
+        },
+        {
+          "sku": "JFA-FE-ABC06",
+          "name": "6 kg ABC Dry Powder",
+          "type": "Portable multipurpose",
+          "audiences": [
+            "Offices",
+            "retail",
+            "workshops"
+          ],
+          "uses": "Use only for suitable mixed-risk premises after competent assessment.",
+          "end_of_life": "Partial discharge requires competent inspection and recharge; retired cylinders go to authorised handlers.",
+          "price_display": "Price to be confirmed"
+        },
+        {
+          "sku": "JFA-FE-CO205",
+          "name": "5 kg CO₂",
+          "type": "Carbon dioxide extinguisher",
+          "audiences": [
+            "Electrical rooms",
+            "server rooms",
+            "labs"
+          ],
+          "uses": "Suitable risks depend on label and site assessment; CO₂ can asphyxiate in confined spaces.",
+          "end_of_life": "Ventilate after discharge; qualified personnel inspect, test and refill cylinders.",
+          "price_display": "Price to be confirmed"
+        },
+        {
+          "sku": "JFA-FE-WET06",
+          "name": "6 L Wet Chemical",
+          "type": "Specialist kitchen protection",
+          "audiences": [
+            "Restaurants",
+            "hotels",
+            "catering kitchens"
+          ],
+          "uses": "For cooking-oil risks only where rating and site assessment confirm suitability.",
+          "end_of_life": "Professional cleanup, inspection and recharge; follow approved handling procedures.",
+          "price_display": "Price to be confirmed"
+        }
+      ]
+    },
+    {
+      "id": "FES",
+      "name": "Fire Extinguisher Systems",
+      "kind": "Systems",
+      "description": "Fire Extinguisher Systems: product/service selection, site suitability and lifecycle information.",
+      "glyph": "🧯",
+      "items": [
+        {
+          "sku": "JFA-FES-SURVEY",
+          "name": "Extinguisher Site Survey",
+          "type": "Assessment service",
+          "audiences": [
+            "SMEs",
+            "property managers",
+            "institutions"
+          ],
+          "uses": "Review hazards, occupancy, placement and equipment suitability.",
+          "end_of_life": "Maintain an asset register; authorised handlers decommission equipment.",
+          "price_display": "Price to be confirmed"
+        },
+        {
+          "sku": "JFA-FES-SETUP",
+          "name": "Supply & Installation Package",
+          "type": "Supply, placement and signage",
+          "audiences": [
+            "Offices",
+            "retail",
+            "industrial sites"
+          ],
+          "uses": "Coordinate selected extinguishers, brackets, signs and handover records.",
+          "end_of_life": "Plan periodic inspection, servicing and replacement.",
+          "price_display": "Price to be confirmed"
+        }
+      ]
+    },
+    {
+      "id": "FA",
+      "name": "Fire Alarms",
+      "kind": "Products",
+      "description": "Fire Alarms: product/service selection, site suitability and lifecycle information.",
+      "glyph": "🔔",
+      "items": [
+        {
+          "sku": "JFA-FA-SMOKE",
+          "name": "Smoke Detector",
+          "type": "Detection device",
+          "audiences": [
+            "Homes",
+            "offices",
+            "accommodation"
+          ],
+          "uses": "Detects smoke in suitable locations; placement follows system design.",
+          "end_of_life": "Replace at manufacturer end-of-life; use approved e-waste channels.",
+          "price_display": "Price to be confirmed"
+        },
+        {
+          "sku": "JFA-FA-MCP",
+          "name": "Manual Call Point",
+          "type": "Manual alarm initiation",
+          "audiences": [
+            "Commercial buildings",
+            "schools"
+          ],
+          "uses": "Allows occupants to initiate an alarm within a designed system.",
+          "end_of_life": "Replace with compatible equipment; use authorised e-waste disposal.",
+          "price_display": "Price to be confirmed"
+        }
+      ]
+    },
+    {
+      "id": "FAS",
+      "name": "Fire Alarm Systems",
+      "kind": "Systems",
+      "description": "Fire Alarm Systems: product/service selection, site suitability and lifecycle information.",
+      "glyph": "🚨",
+      "items": [
+        {
+          "sku": "JFA-FAS-CONV",
+          "name": "Conventional Alarm System",
+          "type": "Panel, zones and devices",
+          "audiences": [
+            "Small commercial buildings",
+            "shops"
+          ],
+          "uses": "Integrated detection and notification for appropriately zoned premises.",
+          "end_of_life": "Maintain test logs; replace obsolete equipment using competent technicians.",
+          "price_display": "Price to be confirmed"
+        },
+        {
+          "sku": "JFA-FAS-ADDR",
+          "name": "Addressable Alarm System",
+          "type": "Panel, loop devices and configuration",
+          "audiences": [
+            "Large premises",
+            "hotels"
+          ],
+          "uses": "Device-level identification where the design calls for addressable technology.",
+          "end_of_life": "Back up configuration, decommission safely and recycle electronics appropriately.",
+          "price_display": "Price to be confirmed"
+        }
+      ]
+    },
+    {
+      "id": "CCTV",
+      "name": "Surveillance & CCTV",
+      "kind": "Products",
+      "description": "Surveillance & CCTV: product/service selection, site suitability and lifecycle information.",
+      "glyph": "📹",
+      "items": [
+        {
+          "sku": "JFA-CCTV-IPCAM",
+          "name": "IP Security Camera",
+          "type": "Network camera",
+          "audiences": [
+            "Homes",
+            "retail",
+            "offices"
+          ],
+          "uses": "Monitor only authorised areas with privacy notices and access controls.",
+          "end_of_life": "Erase credentials and stored data securely; use approved e-waste channels.",
+          "price_display": "Price to be confirmed"
+        },
+        {
+          "sku": "JFA-CCTV-NVR",
+          "name": "Network Video Recorder",
+          "type": "Recording appliance",
+          "audiences": [
+            "SMEs",
+            "facilities teams"
+          ],
+          "uses": "Manage camera footage subject to lawful access and retention controls.",
+          "end_of_life": "Securely wipe storage media and dispose of e-waste responsibly.",
+          "price_display": "Price to be confirmed"
+        }
+      ]
+    },
+    {
+      "id": "CCTVS",
+      "name": "Surveillance & CCTV Systems",
+      "kind": "Systems",
+      "description": "Surveillance & CCTV Systems: product/service selection, site suitability and lifecycle information.",
+      "glyph": "🎥",
+      "items": [
+        {
+          "sku": "JFA-CCTVS-SME",
+          "name": "SME CCTV Installation Package",
+          "type": "Survey, cameras, recorder and handover",
+          "audiences": [
+            "Shops",
+            "offices",
+            "small warehouses"
+          ],
+          "uses": "Design proportionate camera layout, recording plan, access roles and secure remote access.",
+          "end_of_life": "Define retention, access audit, secure wipe and replacement procedures.",
+          "price_display": "Price to be confirmed"
+        },
+        {
+          "sku": "JFA-CCTVS-MAINT",
+          "name": "CCTV Maintenance Plan",
+          "type": "Preventive service",
+          "audiences": [
+            "Existing CCTV owners",
+            "property managers"
+          ],
+          "uses": "Check camera views, recording, storage health, firmware and authorised accounts.",
+          "end_of_life": "Retire devices securely and remove obsolete accounts and credentials.",
+          "price_display": "Price to be confirmed"
+        }
+      ]
+    },
+    {
+      "id": "FFA",
+      "name": "Fire First Aid",
+      "kind": "Products",
+      "description": "Fire First Aid: product/service selection, site suitability and lifecycle information.",
+      "glyph": "🧰",
+      "items": [
+        {
+          "sku": "JFA-FFA-BLANKET",
+          "name": "Fire Blanket",
+          "type": "First-response safety product",
+          "audiences": [
+            "Homes",
+            "kitchens",
+            "small food businesses"
+          ],
+          "uses": "For limited incidents only as directed by product instructions; evacuation remains priority.",
+          "end_of_life": "Replace after use or when damaged/expired per manufacturer guidance.",
+          "price_display": "Price to be confirmed"
+        },
+        {
+          "sku": "JFA-FFA-KIT",
+          "name": "Fire Safety First-Aid Kit",
+          "type": "Emergency support kit",
+          "audiences": [
+            "Workplaces",
+            "schools",
+            "facilities teams"
+          ],
+          "uses": "Supports an emergency plan; does not replace trained responders or medical care.",
+          "end_of_life": "Check expiry dates and dispose of expired contents according to instructions.",
+          "price_display": "Price to be confirmed"
+        }
+      ]
+    },
+    {
+      "id": "FFAS",
+      "name": "Fire First Aid Systems",
+      "kind": "Systems",
+      "description": "Fire First Aid Systems: product/service selection, site suitability and lifecycle information.",
+      "glyph": "🧑‍🚒",
+      "items": [
+        {
+          "sku": "JFA-FFAS-DRILL",
+          "name": "Fire Readiness & Drill Programme",
+          "type": "Training and evacuation practice",
+          "audiences": [
+            "SMEs",
+            "schools",
+            "hotels",
+            "institutions"
+          ],
+          "uses": "Build awareness, evacuation roles, assembly routines and drill records.",
+          "end_of_life": "Review plans after drills/incidents; archive records under retention policy.",
+          "price_display": "Price to be confirmed"
+        },
+        {
+          "sku": "JFA-FFAS-AUDIT",
+          "name": "Fire First-Aid Readiness Audit",
+          "type": "Readiness review",
+          "audiences": [
+            "Employers",
+            "property managers"
+          ],
+          "uses": "Review first-response equipment, notices, roles and escalation procedures.",
+          "end_of_life": "Maintain replacement schedules and responsibly dispose of expired items.",
+          "price_display": "Price to be confirmed"
+        }
+      ]
+    }
+  ]
+}
