@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0.0",
+  "environment": "LOCAL_DEMO",
+  "aliases": {
+    "IO.CATALOG.READ": {
+      "actor": "ANON",
+      "input": {
+        "method": "GET",
+        "resource": "/catalog"
+      },
+      "expected": {
+        "status": 200
+      }
+    },
+    "IO.AUTH.ADMIN": {
+      "actor": "ADMIN-001",
+      "input": {
+        "event": "SIGN_IN"
+      },
+      "expected": {
+        "role": "admin",
+        "state": "ADMIN_PORTAL"
+      }
+    },
+    "IO.AUTH.STAFF": {
+      "actor": "STAFF-001",
+      "input": {
+        "event": "SIGN_IN"
+      },
+      "expected": {
+        "role": "staff",
+        "state": "STAFF_PORTAL"
+      }
+    },
+    "IO.AUTH.CLIENT": {
+      "actor": "CLIENT-001",
+      "input": {
+        "event": "SIGN_IN"
+      },
+      "expected": {
+        "role": "client",
+        "state": "CLIENT_PORTAL"
+      }
+    },
+    "IO.CLIENT.SIGNUP": {
+      "actor": "CLIENT-NEW",
+      "input": {
+        "event": "SIGN_UP",
+        "consent": true
+      },
+      "expected": {
+        "status": "DEMO_ACCOUNT_CREATED"
+      }
+    },
+    "IO.CLIENT.REQUEST": {
+      "actor": "CLIENT-001",
+      "input": {
+        "event": "CREATE_REQUEST",
+        "module": "FE",
+        "sku": "JFA-FE-ABC06",
+        "quantity": 1
+      },
+      "expected": {
+        "status": "REQUEST_STAGED",
+        "requires_admin_review": true
+      }
+    },
+    "IO.AUTH.LOGOUT": {
+      "actor": "CLIENT-001",
+      "input": {
+        "event": "LOGOUT"
+      },
+      "expected": {
+        "status": "SIGNED_OUT"
+      }
+    }
+  }
+}
