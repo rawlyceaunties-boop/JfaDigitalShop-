@@ -1,0 +1,106 @@
+{
+  "machine_id": "JFA-DEMO-WEBAPP-FSM",
+  "version": "0.1.0",
+  "initial_state": "PUBLIC_HOME",
+  "states": [
+    "PUBLIC_HOME",
+    "CATALOG_MODULE",
+    "SIGNUP_FORM",
+    "LOGIN_FORM",
+    "CLIENT_PORTAL",
+    "STAFF_PORTAL",
+    "ADMIN_PORTAL",
+    "REQUEST_STAGED",
+    "LOGGED_OUT",
+    "BIST_RUNNING",
+    "BIST_PASS",
+    "BIST_FAIL"
+  ],
+  "transitions": [
+    {
+      "from": "PUBLIC_HOME",
+      "event": "OPEN_MODULE",
+      "to": "CATALOG_MODULE"
+    },
+    {
+      "from": "PUBLIC_HOME",
+      "event": "SIGN_UP",
+      "to": "SIGNUP_FORM"
+    },
+    {
+      "from": "PUBLIC_HOME",
+      "event": "SIGN_IN",
+      "to": "LOGIN_FORM"
+    },
+    {
+      "from": "LOGIN_FORM",
+      "event": "ROLE_CLIENT",
+      "to": "CLIENT_PORTAL"
+    },
+    {
+      "from": "LOGIN_FORM",
+      "event": "ROLE_STAFF",
+      "to": "STAFF_PORTAL"
+    },
+    {
+      "from": "LOGIN_FORM",
+      "event": "ROLE_ADMIN",
+      "to": "ADMIN_PORTAL"
+    },
+    {
+      "from": "CLIENT_PORTAL",
+      "event": "CREATE_REQUEST",
+      "to": "REQUEST_STAGED"
+    },
+    {
+      "from": "CLIENT_PORTAL",
+      "event": "LOGOUT",
+      "to": "LOGGED_OUT"
+    },
+    {
+      "from": "STAFF_PORTAL",
+      "event": "LOGOUT",
+      "to": "LOGGED_OUT"
+    },
+    {
+      "from": "ADMIN_PORTAL",
+      "event": "LOGOUT",
+      "to": "LOGGED_OUT"
+    },
+    {
+      "from": "LOGGED_OUT",
+      "event": "RETURN_HOME",
+      "to": "PUBLIC_HOME"
+    },
+    {
+      "from": "PUBLIC_HOME",
+      "event": "RUN_BIST",
+      "to": "BIST_RUNNING"
+    },
+    {
+      "from": "BIST_RUNNING",
+      "event": "ALL_CHECKS_PASS",
+      "to": "BIST_PASS"
+    },
+    {
+      "from": "BIST_RUNNING",
+      "event": "CHECK_FAILED",
+      "to": "BIST_FAIL"
+    }
+  ],
+  "io_contract": {
+    "inputs": [
+      "event",
+      "module_id",
+      "sku",
+      "actor_alias",
+      "consent"
+    ],
+    "outputs": [
+      "state",
+      "status",
+      "message",
+      "validation_errors"
+    ]
+  }
+}
